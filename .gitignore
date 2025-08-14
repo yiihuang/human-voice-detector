@@ -1,0 +1,12 @@
+*~
+*.swp
+*.swo
+*.pyc
+.DS_Store
+__pycache__/
+haters/
+
+data/
+saved_models/
+temp/
+.venv
